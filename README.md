@@ -1,16 +1,33 @@
-## Hi there 👋
+![Insert Coin](https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=16&pause=1200&color=FFD700&background=00000000&center=true&vCenter=true&width=600&lines=INSERIR+FICHA+PARA+CONTINUAR;CARREGANDO+PERFIL...;PLAYER+ONE%3A+GABRIELE)
 
-<!--
-**gabrieleg8/gabrieleg8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+### 👾 PLAYER ONE 👾
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+```
+NOME .......... Gabriele Campos
+BASE .......... Rio de Janeiro
+FASE ATUAL ..... Explorando programação
+```
+
+<div align="center">
+
+### 🕹️ ITENS DESBLOQUEADOS 🕹️
+
+![HTML5](https://img.shields.io/badge/HTML5-FF0040?style=for-the-badge&logo=html5&logoColor=FFD700)
+![CSS3](https://img.shields.io/badge/CSS3-00C2FF?style=for-the-badge&logo=css3&logoColor=FFD700)
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=FFD700)
+![SQL](https://img.shields.io/badge/SQL-4DB33D?style=for-the-badge&logo=postgresql&logoColor=FFD700)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=FFD700)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=FFD700)
+![Git](https://img.shields.io/badge/Git-FF6F00?style=for-the-badge&logo=git&logoColor=FFD700)
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+### 🎮 CONTATO 🎮
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFD700)](https://linkedin.com/in/gabrieleccgomes)
+
+</div>
